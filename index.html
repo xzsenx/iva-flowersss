@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IVA — Цветочная студия</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="logo">IVA</div>
+    <div class="tag">Цветочная студия · Белгород</div>
+  </header>
+
+  <section class="promo">
+    <h1>Букет дня 🌿</h1>
+    <p>Сегодня со скидкой — нежный минимал</p>
+  </section>
+
+  <section class="controls">
+    <select id="sort">
+      <option value="popular">По популярности</option>
+      <option value="price">По цене</option>
+    </select>
+  </section>
+
+  <section class="grid" id="grid"></section>
+
+  <footer>
+    <button onclick="sendOrder()">Оформить заказ</button>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
